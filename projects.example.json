@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "settings": {
+    "maxTurnsPerSession": 25,
+    "maxCostPerTurn": 8.0,
+    "turnTimeoutMin": 45,
+    "cycleWaitSec": 20,
+    "maxStalledTurns": 3,
+    "defaultLimitWaitMin": 30,
+    "fallbackModel": "sonnet",
+    "fallbackOnLimit": true
+  },
+  "projects": [
+    {
+      "name": "my-app",
+      "path": "C:\\Users\\you\\projects\\my-app",
+      "taskFile": "C:\\Users\\you\\projects\\my-app\\TASKS.md",
+      "priority": 5,
+      "active": true,
+      "permissionMode": "auto",
+      "minModel": "haiku",
+      "maxModel": "opus",
+      "fableEnabled": false,
+      "fableOnLimit": false,
+      "addedAt": "2026-01-01T00:00:00.000Z",
+      "dailyCostCapUSD": 15,
+      "workStartTime": null,
+      "workEndTime": null,
+      "note": "Example entry - copy this file to projects.json, or just run `watchdog.ps1 -Add <path>` to generate one for real."
+    }
+  ]
+}

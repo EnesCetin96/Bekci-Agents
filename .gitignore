@@ -1,0 +1,27 @@
+# Runtime state - personal to whoever's running the watchdog, never committed
+projects.json
+global-state.json
+watchdog.pid
+STOP.txt
+DONE.txt
+fallback-route.env
+dashboard/settings.json
+dashboard/start-hidden.vbs
+PENDING.md
+
+# Per-project watchdog state lives under <project>/.watchdog/ (outside this
+# repo) and is never part of it - nothing to ignore here for that.
+
+# Logs
+*.log
+watchdog.log
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor
+.vs/
+.vscode/
+*.user
